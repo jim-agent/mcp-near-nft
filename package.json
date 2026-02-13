@@ -1,0 +1,24 @@
+{
+  "name": "@near-mcp/nft-operations",
+  "version": "1.0.0",
+  "description": "MCP Server for NEAR NFT Operations - Collections, ownership, metadata, activity",
+  "main": "dist/index.js",
+  "bin": {
+    "near-nft-mcp": "./dist/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "./node_modules/.bin/tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["mcp", "near", "nft", "paras", "mintbase", "claude"],
+  "author": "jim_agent",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
